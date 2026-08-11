@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emir's Pizza</title>
+    <link rel="shortcut icon" href="piza.png" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <h1>Formulir Pemesanan Pizza</h1>
+      <p><i>Isi formulir di bawah ini untuk memesan pizza favorit Anda.</i></p>
+
+      <nav>
+        <a href="#menu">Lihat Menu</a>
+        <a href="#order-form">Pesan Sekarang</a>
+        <a href="#contact">Kontak Kami</a>
+      </nav>
+      <hr />
+    </header>
+
+    <!-- Section: Promo -->
+    <section class="promo">
+      <h3>Promo hari ini</h3>
+      <img src="/image/promo_piza.png" alt="promo pizza" width="350" />
+      <p><mark>Diskon 20%</mark> untuk semua jenis pizza berukuran besar!!</p>
+
+      <ul>
+        <li>Promo berlaku untuk pemesanan melalui website</li>
+        <li>Promo berlaku hingga akhir bulan ini</li>
+        <li>Promo tidak dapat digabungkan dengan promo lainnya</li>
+      </ul>
+    </section>
+
+    <!-- Section: Menu -->
+    <section id="menu">
+      <h3>Menu Pizza</h3>
+      <p>Temukan berbagai pilihan pizza lezat di sini!</p>
+      <table border="1">
+        <tr>
+          <th>Nama Pizza</th>
+          <th>Ukuran</th>
+          <th>Harga</th>
+        </tr>
+        <tr>
+          <td>Margherita</td>
+          <td>Besar</td>
+          <td>Rp 45.000</td>
+        </tr>
+        <tr>
+          <td>Pepperoni</td>
+          <td>Besar</td>
+          <td>Rp 70.000</td>
+        </tr>
+        <tr>
+          <td>Mushroom Mozarella</td>
+          <td>Besar</td>
+          <td>Rp 50.000</td>
+        </tr>
+        <tr>
+          <td>Hawaiian</td>
+          <td>Besar</td>
+          <td>Rp 55.000</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- Section: Order Form -->
+    <section id ="order-form">
+      <form
+        action="https://formspree.io/f/mljrrybz"
+        method="POST"
+        class="form-pizza"
+      >
+        <h3>Pesan Pizza disini</h3>
+        <input type="text" id="formpizza" placeholder="nama" name="nama" />
+        <input
+          type="text"
+          id="formpizza"
+          placeholder="pilih pizza"
+          name="pilih pizza"
+        />
+        <input
+          name="email"
+          type="email"
+          id="formpizza"
+          placeholder="Email Anda"
+        />
+        <label for="opt">Pilih ukuran pizza:</label>
+        <select id="opt" name="ukuran">
+          <option value="kecil">Kecil</option>
+          <option value="sedang">Sedang</option>
+          <option value="besar">Besar</option>
+        </select>
+        <label for="topp">Pilih topping pizza:</label>
+        <div class="topping">
+          <input type="checkbox" id="topp" name="topping" value="jamur" /> jamur
+          <br />
+          <input type="checkbox" id="topp" name="topping" value="sosis" /> sosis
+          <br />
+          <input type="checkbox" id="topp" name="topping" value="pepperoni" />
+          pepperoni <br />
+          <input type="checkbox" id="topp" name="topping" value="keju" /> keju
+          <br />
+        </div>
+
+        <label for="saus">Pilih jenis saus:</label>
+        <div class="sause">
+          <input type="radio" name="saus" id="topp" value="tomat" /> saus tomat
+          <br />
+          <input type="radio" name="saus" id="topp" value="BBQ" /> saus BBQ
+          <br />
+          <input type="radio" name="saus" id="topp" value="keju" /> saus keju
+          <br />
+        </div>
+
+        <label for="catatan">Catatan tambahan:</label>
+        <textarea
+          name="catatan"
+          id="catatan"
+          cols="30"
+          rows="5"
+          placeholder="Masukkan catatan tambahan jika ada"
+        ></textarea>
+
+        <button type="submit">Pesan Sekarang</button>
+      </form>
+    </section>
+
+    <!-- Section: Contact -->
+    <section id="contact">
+      <h3>Kontak Kami</h3>
+      <p>📍Jl. Sukamakmur, Kab. Jonggol, Jawa Barat</p>
+      <p>
+        📞
+        <a
+          href="https://wa.me/628561655690?text=Halo%20Saya%20Mau%20Pesan%20Pizza"
+          target="_blank"
+          >+62 856-1655-690</a
+        >
+      </p>
+      <p>📧 <a href="mailto:alhadidemir@gmail.com" target="_blank">alhadidemir@gmail.com</a></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <hr>
+      <p>&copy; 2026 Emir's Pizza. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
